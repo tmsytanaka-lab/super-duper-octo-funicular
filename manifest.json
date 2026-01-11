@@ -1,0 +1,16 @@
+{
+  "name": "Basketball Timer Pro",
+  "short_name": "バスケタイマー",
+  "start_url": "index.html",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/889/889614.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
